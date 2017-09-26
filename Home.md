@@ -6,3 +6,4 @@
 * [北理工](http://mirror.bit.edu.cn/web/)
 * [重庆大学](http://mirrors.cqu.edu.cn/)
 * [浙江大学](http://mirrors.zju.edu.cn/)
+* [东北大学](http://mirror.neu.edu.cn/)
