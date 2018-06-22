@@ -1,3 +1,4 @@
+```
 package com.tinam.utils;
 
 import java.io.ByteArrayInputStream;
@@ -61,3 +62,4 @@ public class GzipTest {
 		return byteOut.toString(default_chaset);
 	}
 }
+```
